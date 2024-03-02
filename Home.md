@@ -44,4 +44,4 @@ Here is where I believe WP43/C47 has the edge (but of course I would know much l
 - Curve fitting application, which is really rich and takes good advantage of the screen real estate. Ultimately, I expect the DB48X HP48-style plotting application to prove at least as good, but for the moment it's not implemented on DB48X.
 - Matrix editing (an HP-48SX like matrix writer is not implemented yet on DB48X, so you need to enter matrices with brackets)
 - Keyboard and menu customization
-- Alpha entry for special characters (I expect the future characters menu to be at least as usable, but for now C47 has a clear edge to enter Greek text) 
+- Alpha entry for special characters (I expect the future characters menu to be at least as usable, but for now C47 has a clear edge to enter Greek text or a variable name with a subscript like x₀).
