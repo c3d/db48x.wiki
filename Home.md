@@ -24,6 +24,7 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - Support for equations and algebraic expressions, including ability to build expressions using stack operations (e.g. "X 10 *" builds equation "X*10"). WP43/C47 has some limited support for equations, but they are a "distinct entity" in the calculator, usable only for plotting, integrating and root-finding.
 - Symbolic operations, including on complex number or in matrices
 - Graphics, e.g. drawing text, lines, shapes, with patterns, arbitrary line widths, and so on.
+- Advanced plotting (e.g. polar or parametric plots, bar plots, etc)
 - Muscle memory relative to the DM42 or HP42 (one exception was swapping exp and log10).
 - Large level of source code compatibility with existing HP calculators. My objective is that you can take most non-system RPL programs and expect it to work the same way. I went out of my way to implement many compatibility features, from command spelling (You can type DUP in a program, and choose if the calculator shows it as DUP,  Dup, dup or Duplicate)
 - Command-line history, Undo and text editing capabilities (copy/paste, search and replace)
