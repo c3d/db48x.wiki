@@ -19,7 +19,7 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - Mix and match arithmetic, e.g. computations mixing polar and rectangular, fractions and decimal, angles in various units, and so on.
 - Superior programming model, e.g. ability for programs to generate programs (homoiconicity), programmable parsing ("STR->"), structured control flow (e.g. for, while and until loops, if-then-else, iferr, and so on).
 - RPL-inherited variable management, with names, directory, local names, and so on. Note that DB48X has configurable support for numbered variables to make it easier to port programs from RPN calculators.
-- RPL-inherited "no limits" approach to text, as opposed to 196 characters on WP43/C47.
+- RPL-inherited "no limits" approach to text, as opposed to 196 characters on WP43/C47 with HP41-style "register-oriented" text features.
 - Support for equations and algebraic expressions, and ability to build expressions using stack operations (e.g. "X 10 *" builds equation "X*10")
 - Symbolic operations, including on complex number or in matrices
 - Graphics (I believe that at this time, C47 only draws curves for statistical curve fitting, but I may be wrong).
