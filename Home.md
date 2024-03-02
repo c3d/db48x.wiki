@@ -23,7 +23,7 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - RPL-inherited "no limits" approach to text, as opposed to 196 characters on WP43/C47 with HP41-style "register-oriented" text features.
 - Support for equations and algebraic expressions, including ability to build expressions using stack operations (e.g. "X 10 *" builds equation "X*10"). WP43/C47 has some limited support for equations, but they are a "distinct entity" in the calculator, usable only for plotting, integrating and root-finding.
 - Symbolic operations, including on complex number or in matrices
-- Graphics (I believe that at this time, C47 only draws curves for statistical curve fitting, but I may be wrong).
+- Graphics, e.g. drawing text, lines, shapes, with patterns, arbitrary line widths, and so on.
 - Muscle memory relative to the DM42 or HP42 (one exception was swapping exp and log10).
 - Large level of source code compatibility with existing HP calculators. My objective is that you can take most non-system RPL programs and expect it to work the same way. I went out of my way to implement many compatibility features, from command spelling (You can type DUP in a program, and choose if the calculator shows it as DUP,  Dup, dup or Duplicate)
 - Command-line history, Undo and text editing capabilities (copy/paste, search and replace)
@@ -41,7 +41,7 @@ Here is where I believe WP43/C47 has the edge (but of course I would know much l
 - Amount of information in the status bar (DB48X is closer to DM42 in that respect)
 - Per-country localization support (I think DB48X support most localization features, but does not have things like SETJPN), something I am likely to steal some day.
 - More feature-complete in some areas like probabilities or statistics, or advanced mathematical functions (Bessel function, etc), eigenvalues, etc
-- Curve fitting application, which is really rich and takes good advantage of the screen real estate. Ultimately, I expect the DB48X HP48-style plotting application to prove at least as good, but for the moment it's not implemented on DB48X.
+- Curve fitting / plotting application, which is really rich and takes good advantage of the screen real estate. Ultimately, I expect the DB48X HP48-style plotting application to prove at least as good, but for the moment it's not implemented on DB48X (only basic function plotting is available).
 - Matrix editing (an HP-48SX like matrix writer is not implemented yet on DB48X, so you need to enter matrices with brackets)
 - Keyboard and menu customization
 - Alpha entry for special characters (I expect the future characters menu to be at least as usable, but for now C47 has a clear edge to enter Greek text or a variable name with a subscript like x₀).
