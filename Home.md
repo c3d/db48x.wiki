@@ -14,7 +14,7 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - Variable precision arithmetic for real numbers (e.g. compute sin(3) with 100 digits), higher limit for integers (above 1000 digits, e.g. 500!)
 - Binary number arithmetic above 64 bit, and in any base up to 36. (And I don't understand why numbers change sign with base on C47)
 - Ability to use hardware-accelerated floating-point for speed
-- Handling of units, except for special cases such as angles, date or time where C47 does at least as well
+- Handling of units, except for special cases such as angles, date or time where C47 does at least as well. DB48X deals with unit _expressions_, so it can convert from `km/h` to `mph` or to `in/ms`. These conversions are fully customizable, making it possible to add monetary units and then convert units such as dollars per kilowatt. WP43/C47 takes the approach of having a catalog of unit conversion functions which is large, but not as safe or effective as integrating the unit with the value.
 - Mix and match operations, e.g. computations mixing polar and rectangular, fractions and decimal, angles in various units, algebraic and RPN, and so on.
 - Superior programming model, e.g. ability for programs to generate programs (homoiconicity), programmable parsing ("STR->"), structured control flow (e.g. for, while and until loops, if-then-else, iferr, and so on).
 - RPL-inherited variable management, with names, directory, local names, and so on. Note that
