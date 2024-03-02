@@ -20,13 +20,13 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - Superior programming model, e.g. ability for programs to generate programs (homoiconicity), programmable parsing ("STR->"), structured control flow (e.g. for, while and until loops, if-then-else, iferr, and so on).
 - RPL-inherited variable management, with names, directory, local names, and so on.
 - Support for equations and algebraic expressions, and ability to build expressions using stack operations (e.g. "X 10 *" builds equation "X*10")
-- Symbolic operations, including on complex number or matrices
+- Symbolic operations, including on complex number or in matrices
 - Graphics (I believe that at this time, C47 only draws curves for statistical curve fitting, but I may be wrong).
 - Muscle memory relative to the DM42 or HP42 (one exception was swapping exp and log10).
 - Large level of source code compatibility with existing HP calculators. My objective is that you can take most non-system RPL programs and expect it to work the same way. I went out of my way to implement many compatibility features, from command spelling (You can type DUP in a program, and choose if the calculator shows it as DUP,  Dup, dup or Duplicate)
 - Command-line history, Undo and text editing capabilities (copy/paste, search and replace)
 - Customizable units and constants, e.g. to allow currency conversions
-- Integration of the flash disk for "STO", "RCL" or statistics
+- Integration of the flash disk for "STO", "RCL" or statistics, e.g. `3 "FOO.TXT" STO` creates a text file called `DATA/FOO.TXT` that contains the text `3`.
 - Command catalog with auto-completion
 - Optimized alphanumeric entry
 - Subjectively, it feels a bit faster and snappier
