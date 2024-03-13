@@ -29,8 +29,8 @@ Feature-wise, here are a few areas where I believe DB48X currently has an edge:
 - Customizable units and constants, e.g. to allow currency conversions
 - Integration of the flash disk for "STO", "RCL" or statistics, e.g. `3 "FOO.TXT" STO` creates a text file called `DATA/FOO.TXT` that contains the text `3`.
 - Command catalog with auto-completion
-- Optimized alphanumeric entry
-- Subjectively, it feels a bit faster and snappier
+- Optimized alphanumeric entry, e.g. holding up or down arrow to get transient uppercase or lowercase alpha.
+- Subjectively, it feels a bit faster and snappier, and at least [in some benchmarks](https://forum.swissmicros.com/viewtopic.php?p=31730#p31730), it [is measurably faster](https://forum.swissmicros.com/viewtopic.php?p=31961#p31961).
 
 ## Reasons to prefer WP43/C47
 
@@ -43,4 +43,3 @@ Here is where I believe WP43/C47 has the edge (but of course I would know much l
 - Curve fitting / plotting application, which is really rich and takes good advantage of the screen real estate. Ultimately, I expect the DB48X HP48-style plotting application to prove at least as good, but for the moment it's not implemented on DB48X (only basic function plotting is available).
 - Matrix editing (an HP-48SX like matrix writer is not implemented yet on DB48X, so you need to enter matrices with brackets)
 - Keyboard and menu customization
-- Alpha entry for special characters (I expect the future characters menu to be at least as usable, but for now C47 has a clear edge to enter Greek text or a variable name with a subscript like x₀).
