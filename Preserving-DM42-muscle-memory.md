@@ -10,11 +10,12 @@ A lot of effort went into preserving DM42/HP42 muscle memory for DB48X. This mak
 7. `𝛑` replaced with `CONST` for the `ConstantsMenu`, which does include 𝛑 and other constants
 8. `LastX` replaced with `Last` for `LastArguments`
 9. `CLEAR` replaced with `CLR` for the `ClearThingsMenu` which includes the Clear stack command
-10. Up and down arrows replaced with left and right
+10. `ASN` replaced with `->Num` (to memorise, ASN = As Numerical Value).
+11. Up and down arrows replaced with left and right
 
 # Commands that are in the same spot
 
-Most other commands are literally at the same spot, sometimes invoking a menu instead of a command: `1/x`, `y^x`, `√x`, `x^2`, `10^x`, `LN`, `STO`, `COMPLEX` (`ComplexMenu`), `sin`, `cos`, `tan` and their inverse, `ENTER` (duh), `X⇆Y` (`Swap` in RPL), `+/-` (`Negate` in RPL), `EEX`, Backspace / `Drop`, `Alpha`, `Modes`, `Disp`, Solver, Integration, Matrix, Statistics, Bases, Conversions, Flags, Probabilities, `ASN` for key assignment, User mode (RPL equivalent of `Custom`), PGM.FN for `ProgramMenu`, `Print`, `Setup`, `Show`, `R/S` (`Evaluate` or `=` or space in RPL), `PRGM` to insert RPL programs, and the `Catalog`.
+Most other commands are literally at the same spot, sometimes invoking a menu instead of a command: `1/x`, `y^x`, `√x`, `x^2`, `10^x`, `LN`, `STO`, `COMPLEX` (`ComplexMenu`), `sin`, `cos`, `tan` and their inverse, `ENTER` (duh), `X⇆Y` (`Swap` in RPL), `+/-` (`Negate` in RPL), `EEX`, Backspace / `Drop`, `Alpha`, `Modes`, `Disp`, Solver, Integration, Matrix, Statistics, Bases, Conversions, Flags, Probabilities, User mode (RPL equivalent of `Custom`, not implemented yet), PGM.FN for `ProgramMenu`, `Print`, `Setup`, `Show`, `R/S` (`Evaluate` or `=` or space in RPL), `PRGM` to insert RPL programs, and the `Catalog`.
 
 Also, the shift key, `EXIT`/`On`, `Off`, and obviously `+`, `-`, `*` and `/` are all where expected. This is not a given, WP43 moved even these.
 
